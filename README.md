@@ -19,12 +19,19 @@ Split the window into 1–4 panes like Q-Dir, open tabs in each pane, and move f
 - Multiple tabs per pane — drag a tab to reorder it or move it to another pane (hold **Ctrl** to copy)
 - Drag a tab outside G-Folder to open that folder in File Explorer at the drop position
 - Reopen closed tabs (Ctrl+Shift+T), favorites bar (drop a folder on it to add)
+- Save the current setup (pane layout and open tabs) under a name and reopen it any time
 
 **File operations**
 - The real Windows Explorer context menu (archivers, "Open with", etc. just work)
 - Copy / cut / paste are compatible with File Explorer, with undo (Ctrl+Z)
 - Drag & drop: same drive = move, other drive = copy; right-drag shows a menu
 - Batch rename (F2), folder size calculation, export a file list to CSV
+- Paste folder structure only: copy folders and recreate just their subfolder tree, without files
+- Eject USB / external drives from the drive or tab right-click menu — if it can't be ejected, G-Folder tells you which program is using it
+
+**Search**
+- Filter the current folder as you type (Ctrl+F)
+- Search everywhere: find files by name on all drives instantly (installer edition only)
 
 **View**
 - Extra large icons (photo thumbnails) to Details, Ctrl+Wheel to zoom
@@ -35,7 +42,7 @@ Split the window into 1–4 panes like Q-Dir, open tabs in each pane, and move f
 **Handy extras**
 - Open a photo and flip to the next/previous one in the Windows Photos app
 - Type `cmd`, `wsl` or `powershell` in the address bar to open it in the current folder
-- Filter the current folder, jump by typing letters
+- Jump to a file by typing letters
 - Optional "Open with G-Folder" in the File Explorer right-click menu
 - Auto-refresh when folder contents change
 
@@ -45,7 +52,7 @@ Split the window into 1–4 panes like Q-Dir, open tabs in each pane, and move f
 
 1. [**Download G-Folder_Setup.exe**](https://github.com/SEOGEON-rjs/G-Folder/releases/latest/download/G-Folder_Setup.exe)
 2. Run it — no administrator rights needed. Pick **Language: English** at the bottom-left of the setup window.
-3. G-Folder tells you when a new version is available. Running the new setup keeps your settings.
+3. G-Folder tells you when a new version is available. Click **Update now** to download and install it (1.1.9 or later). Your settings are kept.
 
 **Requirements:** Windows 10 / 11 (64-bit)
 
@@ -108,13 +115,16 @@ G-Folder is free. If it helps you, you can support development on [Ko-fi](https:
 
 - [**G-Folder_Setup.exe 다운로드**](https://github.com/SEOGEON-rjs/G-Folder/releases/latest/download/G-Folder_Setup.exe) — Windows 10 / 11 (64비트), 관리자 권한 필요 없음
 - 설치 화면 왼쪽 아래에서 언어(한국어 / English)를 고를 수 있고, 설치 후에는 **기타 → 언어 (Language)** 에서 바꿀 수 있습니다.
-- 새 버전이 나오면 프로그램을 켤 때 알려 줍니다. 받은 설치 파일을 실행하면 설정은 유지한 채 업데이트됩니다.
+- 새 버전이 나오면 프로그램을 켤 때 알려 줍니다. **지금 업데이트**를 누르면 받아서 설치까지 합니다 (1.1.9부터). 설정은 그대로입니다.
 
 **주요 기능**
 - 1·2·3·4분할 등 9가지 창 배치, 창마다 여러 탭, 탭을 끌어 다른 창으로 이동 (Ctrl = 복사), G-Folder 밖으로 끌면 파일 탐색기로 열기
 - 윈도우 탐색기와 같은 우클릭 메뉴, 탐색기와 호환되는 복사·붙여넣기, 실행 취소
 - 사진 미리보기(아주 큰 아이콘) ~ 자세히, Ctrl+휠 확대, 폴더마다 정렬 방식 기억, 색상 필터, 어두운/밝은 테마
-- 여러 파일 한꺼번에 이름 바꾸기, 폴더 크기 계산, 파일 목록 CSV 내보내기
+- 여러 파일 한꺼번에 이름 바꾸기, 폴더 크기 계산, 파일 목록 CSV 내보내기, 파일 없이 폴더 구조만 붙여넣기
+- 통합 검색: 모든 드라이브의 파일을 이름으로 바로 찾기 (설치판만, 스토어판에는 없음)
+- 세팅 저장: 지금 창 배치와 열린 탭을 이름을 붙여 저장해 두고 다시 열기
+- USB·외장 하드 꺼내기: 드라이브나 탭을 우클릭해 꺼내기, 못 꺼내면 어떤 프로그램이 쓰고 있는지 알려 줌
 
 **"Windows의 PC 보호" 창이 뜰 때**
 코드 서명이 아직 없어 처음 실행할 때 경고가 뜰 수 있습니다. **추가 정보 → 실행**을 누르세요. 브라우저에서 다운로드가 막히면 다운로드 목록의 **… → 유지 → 그래도 유지**를 누르세요.
